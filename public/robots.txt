@@ -1,0 +1,30 @@
+User-agent: *
+Content-signal: search=yes, ai-input=yes, ai-train=yes, use=reference
+Allow: /
+
+# OpenAI Search & User Fetch
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity Search
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic / Claude Web Fetch
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Google Gemini / AI Overviews
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://lekanar.com/sitemap.xml
